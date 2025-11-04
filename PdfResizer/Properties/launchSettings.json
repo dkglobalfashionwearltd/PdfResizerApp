@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "PdfResizer": {
+      "commandName": "Project",
+      "commandLineArgs": "\r\n"
+    }
+  }
+}
